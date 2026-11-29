@@ -82,21 +82,9 @@ The classic arcade game in plain JavaScript.
 | [star__wars](https://github.com/MaratMeryasov/star__wars) | *Star Wars* page | HTML |
 | [skinali](https://github.com/MaratMeryasov/skinali) | PHP website | PHP |
 
-## 📊 GitHub stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=MaratMeryasov&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats">
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MaratMeryasov&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages">
-
-</div>
-
 ## 📫 Contact
 
-<!-- Add your contacts, for example:
-[![Telegram](https://img.shields.io/badge/-Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/your_nick)
-[![Email](https://img.shields.io/badge/-Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:you@example.com)
--->
+[![Telegram](https://img.shields.io/badge/-Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/MaratITSOLUXE)
 
 ---
 
